@@ -1,0 +1,695 @@
+
+/* ==============================
+   ZELAFI WEBSITE - MAIN STYLES
+================================ */
+
+:root {
+    --green: #176b45;
+    --dark-green: #10452f;
+    --light-green: #eaf4ec;
+    --cream: #f8faf5;
+    --text: #24352b;
+    --muted: #68766d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: "Manrope", sans-serif;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+.header {
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Manrope", sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--dark-green);
+}
+
+.logo-icon {
+    font-size: 30px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-links .nav-contact {
+    background: var(--green);
+    color: white;
+    padding: 11px 20px;
+    border-radius: 30px;
+}
+
+.nav-contact:hover {
+    background: var(--dark-green);
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(9, 48, 31, 0.94), rgba(15, 75, 46, 0.72)),
+        url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1800") center/cover;
+}
+
+.hero-content {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.eyebrow, .section-label {
+    color: #4d9d6b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+.hero .eyebrow {
+    color: #b6e5c2;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 70px);
+    max-width: 760px;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: #a8e0b7;
+}
+
+.hero-description {
+    max-width: 620px;
+    font-size: 18px;
+    color: #e2eee5;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #2d8a58;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #216d45;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--dark-green);
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 90px 0;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 20px;
+    color: var(--dark-green);
+}
+
+.section-description {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* MISSION AND VISION */
+
+.mission-section {
+    background: var(--cream);
+    padding: 65px 0;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 35px rgba(20,60,35,0.06);
+}
+
+.vision-card {
+    background: var(--dark-green);
+    color: white;
+}
+
+.card-icon {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.mission-card h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.mission-card p:last-child {
+    color: var(--muted);
+}
+
+.vision-card h2 {
+    color: white;
+}
+
+.vision-card p:last-child {
+    color: #d0e3d5;
+}
+
+.vision-card .section-label {
+    color: #a8e0b7;
+}
+
+/* ACTIVITIES */
+
+.activities-section {
+    background: white;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+    text-align: left;
+}
+
+.activity-card {
+    border-radius: 18px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 8px 30px rgba(20,60,35,0.09);
+    transition: transform 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-7px);
+}
+
+.activity-image {
+    min-height: 190px;
+    display: grid;
+    place-items: center;
+    font-size: 65px;
+}
+
+.clean-sweep {
+    background: #e7f1df;
+}
+
+.pooja-prana {
+    background: #f7ebdf;
+}
+
+.green-grind {
+    background: #e2eee5;
+}
+
+.activity-content {
+    padding: 25px;
+}
+
+.activity-content h3 {
+    font-size: 22px;
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.activity-content p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* PANCHABOOTHAMS */
+
+.elements-section {
+    background: var(--light-green);
+}
+
+.elements-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+    margin-top: 45px;
+}
+
+.element-card {
+    background: white;
+    padding: 28px 15px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(20,60,35,0.05);
+}
+
+.element-card span {
+    font-size: 35px;
+}
+
+.element-card h3 {
+    margin-top: 12px;
+    color: var(--dark-green);
+}
+
+.element-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: var(--cream);
+}
+
+.contact-section .btn {
+    margin-top: 30px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0c3021;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: "Manrope", sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.footer p {
+    color: #c4d8ca;
+    margin-top: 8px;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px !important;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .activity-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .elements-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 520px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .mission-grid,
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-card {
+        padding: 30px 24px;
+    }
+
+    .elements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+}
+
+/* ZeLaFi logo size correction */
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.navbar .logo img {
+    width: 190px !important;
+    height: 65px !important;
+    object-fit: contain;
+    display: block;
+}
+
+/* ==============================
+   ZELAFI CONTACT SECTION
+================================ */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.contact-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(20, 60, 35, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+.contact-card span {
+    font-size: 36px;
+}
+
+.contact-card h3 {
+    color: var(--dark-green);
+    font-size: 21px;
+}
+
+.contact-card a {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.contact-button {
+    margin-top: 35px;
+}
+
+/* Mobile contact layout */
+
+@media (max-width: 600px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SIX ZELAFI INITIATIVE CARDS */
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+    text-align: left;
+}
+
+.initiative-icon {
+    min-height: 175px;
+    display: grid;
+    place-items: center;
+    font-size: 65px;
+}
+
+.initiative-icon.clean-sweep {
+    background: #e4f2e7;
+}
+
+.initiative-icon.reearth {
+    background: #e5f0df;
+}
+
+.initiative-icon.rebottle {
+    background: #e2eff5;
+}
+
+.initiative-icon.loop-bin {
+    background: #f2e8f3;
+}
+
+.initiative-icon.green-grind {
+    background: #e2eee5;
+}
+
+.initiative-icon.pooja-prana {
+    background: #f8ebdf;
+}
+
+.initiative-number {
+    display: inline-block;
+    color: #43845d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.activity-content {
+    padding: 25px;
+}
+
+.activity-content h3 {
+    font-size: 22px;
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.activity-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+    .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.footer-logo img {
+    width: 190px;
+    height: 65px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+/* ZELAFI PROFESSIONAL FOOTER */
+
+.footer {
+    background: #0c3021;
+    color: white;
+    padding: 55px 0 25px;
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.footer-logo img {
+    width: 190px;
+    height: 70px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.footer h3 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 21px;
+}
+
+.footer-details {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-bottom: 35px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
+}
+
+.footer-item span {
+    font-size: 23px;
+}
+
+.footer-item p {
+    color: #d4e5d9;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.footer-item a {
+    color: #d4e5d9;
+}
+
+.footer-item a:hover {
+    color: #a8e0b7;
+    text-decoration: underline;
+}
+
+.footer .copyright {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 22px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #b8cec0;
+}
+
+@media (max-width: 600px) {
+    .footer-details {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 15px;
+        gap: 22px;
+    }
+}
+
